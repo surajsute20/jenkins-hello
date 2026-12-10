@@ -1,2 +1,2 @@
 # hello.py
-print("Hello from Jenkins + GitHub Auto Build! v5")
+pri("Hello from Jenkins + GitHub Auto Build! v5")
